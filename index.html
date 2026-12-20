@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MRT Studios: Break the Castle</title>
+<meta name="description" content="MRT Studios makes Break the Castle, a one-finger castle smashing game for Android. Pull, aim, smash!">
+<meta property="og:title" content="Break the Castle by MRT Studios">
+<meta property="og:description" content="Pull, aim, smash! Evolve from slingshot to missile and conquer every castle.">
+<meta property="og:image" content="https://mrtmtu.github.io/img/share.jpg">
+<meta name="theme-color" content="#8BC464">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Baloo;src:url(font/KaleBaloo.woff2) format("woff2");font-display:swap}
+:root{--plum:#3B2350;--cream:#FFF3DF;--orange:#F5862B;--grass:#8BC464;--path:#FFD28C}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--plum);font:400 19px/1.5 Baloo,system-ui,sans-serif;
+ background:linear-gradient(90deg,transparent 0 calc(50% - 130px),var(--path) calc(50% - 130px) calc(50% + 130px),transparent calc(50% + 130px)) var(--grass)}
+html[lang=en] .tr,html[lang=tr] .en{display:none}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--plum);outline-offset:4px;border-radius:10px}
+header,main,footer{max-width:960px;margin:0 auto;padding-inline:20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.studio,.lang button{background:var(--cream);border:4px solid var(--plum);border-radius:999px;padding:5px 18px;font:inherit;color:inherit}
+.studio{font-size:21px;line-height:1.4}
+.lang{display:flex;gap:8px}
+.lang button{cursor:pointer;min-width:60px;min-height:44px}
+.lang button[aria-pressed=true]{background:var(--plum);color:var(--cream)}
+.hero{background:var(--cream);border:6px solid var(--plum);border-radius:32px;overflow:hidden;box-shadow:0 10px 0 var(--plum)}
+.hero img{display:block;width:100%;height:auto;border-bottom:6px solid var(--plum)}
+.pitch{padding:26px clamp(20px,5vw,44px) 34px;display:grid;gap:22px;align-items:center}
+h1{margin:0 0 8px;font-size:clamp(30px,5vw,44px);line-height:1.1;font-weight:400;text-wrap:balance}
+.pitch p{margin:0;max-width:56ch}
+.play{display:inline-block;background:var(--orange);border:4px solid var(--plum);border-radius:20px;box-shadow:0 6px 0 var(--plum);padding:12px 26px;font-size:23px;line-height:1.25;text-decoration:none;text-align:center;transition:transform .1s,box-shadow .1s}
+.play:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--plum)}
+.play:active{transform:translateY(6px);box-shadow:none}
+@media(min-width:760px){.pitch{grid-template-columns:1fr auto;gap:40px}}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:44px 0 0;padding:0;list-style:none}
+.shots img{display:block;width:100%;height:auto;border:4px solid var(--plum);border-radius:20px}
+@media(max-width:700px){.shots{grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}}
+footer{padding-block:44px 40px}
+.contact{background:var(--cream);border:4px solid var(--plum);border-radius:24px;padding:18px 26px;display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between}
+.contact a{display:inline-block;padding-block:6px;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.play{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <span class="studio">MRT Studios</span>
+ <div class="lang"><button type="button" data-l="en" lang="en" aria-label="English">EN</button><button type="button" data-l="tr" lang="tr" aria-label="Türkçe">TR</button></div>
+</header>
+<main>
+ <section class="hero">
+  <img src="img/banner.webp" width="1024" height="500" alt="Break the Castle">
+  <div class="pitch">
+   <div class="en"><h1>Pull, aim, smash!</h1><p>Break the Castle is a one-finger castle smashing game for Android. Start with a slingshot, bring the towers down piece by piece and evolve all the way to the missile. Free to play, works offline.</p></div>
+   <div class="tr"><h1>Ger, nişan al, yık!</h1><p>Break the Castle, Android için tek parmakla oynanan bir kale yıkma oyunu. Sapanla başla, kuleleri parça parça devir, silahını füzeye kadar evrimleştir. Ücretsiz, internet olmadan da oynanır.</p></div>
+   <a class="play" href="https://play.google.com/store/apps/details?id=com.mrtstudio.breakthecastle"><span class="en">Get it on Google Play</span><span class="tr">Google Play'den indir</span></a>
+  </div>
+ </section>
+ <ul class="shots en">
+  <li><img src="img/en-01.webp" width="540" height="960" loading="lazy" alt="Aiming the slingshot at a castle"></li>
+  <li><img src="img/en-02.webp" width="540" height="960" loading="lazy" alt="A castle crumbling, 68% destroyed"></li>
+  <li><img src="img/en-03.webp" width="540" height="960" loading="lazy" alt="Unlocking the trebuchet"></li>
+  <li><img src="img/en-04.webp" width="540" height="960" loading="lazy" alt="A boss castle guarded by cannons at night"></li>
+ </ul>
+ <ul class="shots tr">
+  <li><img src="img/tr-01.webp" width="540" height="960" loading="lazy" alt="Sapanla kaleye nişan alma"></li>
+  <li><img src="img/tr-02.webp" width="540" height="960" loading="lazy" alt="Parça parça çöken kale"></li>
+  <li><img src="img/tr-03.webp" width="540" height="960" loading="lazy" alt="Trebuchet silahının açılması"></li>
+  <li><img src="img/tr-04.webp" width="540" height="960" loading="lazy" alt="Gece, toplarla korunan büyük kale"></li>
+ </ul>
+</main>
+<footer>
+ <div class="contact">
+  <a href="mailto:mrtstudios.destek@gmail.com">mrtstudios.destek@gmail.com</a>
+  <a href="https://sites.google.com/view/mrtstudios-privacy/ana-sayfa"><span class="en">Privacy policy</span><span class="tr">Gizlilik politikası</span></a>
+ </div>
+</footer>
+<script>
+(function(){
+ var b=document.querySelectorAll('.lang button');
+ function set(l){document.documentElement.lang=l;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.l===l)})}
+ var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+ set(s==='tr'||s==='en'?s:/^tr/i.test(navigator.language)?'tr':'en');
+ b.forEach(function(x){x.onclick=function(){set(x.dataset.l);try{localStorage.setItem('lang',x.dataset.l)}catch(e){}}});
+})();
+</script>
+</body>
+</html>
